@@ -1,99 +1,62 @@
-# 📊 Machine Learning Data Preparation Pipeline
+Como você já subiu a pasta do projeto de Pipeline, o seu repositório agora precisa de um README principal (o "README da raiz"). Ele vai servir como o mapa do seu portfólio, explicando quem você é e o que são cada uma das pastas lá dentro.
 
-Este projeto demonstra a aplicação prática de técnicas fundamentais de Ciência de Dados e Machine Learning, incluindo pré-processamento de dados, engenharia de features, transformação de variáveis, processamento de linguagem natural e redução de dimensionalidade.
+Aqui está um modelo profissional e direto, focado no seu Top 3 (Engenharia de Software + Dados).
 
-## 🎯 Objetivo
+📝 O que fazer agora:
+Abra o Bloco de Notas.
 
-Explorar e aplicar diferentes técnicas utilizadas no pipeline de dados, desde o tratamento de features até a modelagem e avaliação de algoritmos de Machine Learning.
+Cole o texto abaixo.
 
----
+Salve como README.md.
 
-## 🧠 Conceitos Abordados
+Mova esse arquivo para a raiz do seu repositório (fora da pasta do pipeline).
 
-### 🔹 Features em Machine Learning
-As features representam as variáveis de entrada utilizadas pelos modelos. O tratamento adequado é essencial para melhorar a performance dos algoritmos, evitando problemas como escala inconsistente, ruído e dados irrelevantes.
+No terminal, use: git add README.md, git commit -m "docs: adiciona readme principal", git push.
 
-### 🔹 Seleção de Features
-Foram abordadas três principais técnicas:
+Conteúdo do README Principal:
+Markdown
+# 🚀 Engenharia de Software & Ciência de Dados | Portfólio
 
-- **Filtragem (Filter):** seleção baseada em métricas estatísticas (ex: correlação)
-- **Wrapper:** utiliza modelos para avaliar subconjuntos de features
-- **Embedding:** seleção integrada ao treinamento (ex: Lasso, árvores)
+Seja bem-vindo ao meu repositório de projetos! Aqui reúno soluções técnicas que desenvolvi durante minha graduação em **Engenharia de Software (Infnet)** e especializações em **Ciência de Dados (Alura)**. 
 
-### 🔹 Representação Matemática dos Dados
-- **Escalar:** valor único (ex: idade)
-- **Vetor:** conjunto de valores (ex: características de um paciente)
-- **Espaço vetorial:** conjunto de vetores representando o dataset
+Meu foco é a intersecção entre o desenvolvimento de software robusto e a extração estratégica de valor através dos dados.
 
 ---
 
-## 🧪 Dataset Utilizados
+## 🛠️ Projetos em Destaque (Top 3)
 
-- Breast Cancer Dataset
-- Large Movie Review Dataset (IMDB)
-- Powerlifting Dataset
-- Lung Cancer Prediction Dataset
+### 1. 📊 [Machine Learning Data Prep Pipeline](./ml-data-prep-pipeline)
+**Tecnologias:** Python, Scikit-Learn, NLP, Pandas.
+- Pipeline completo de preparação de dados.
+- Implementação de Feature Engineering (Encoding, Normalização, Discretização).
+- Processamento de Linguagem Natural (Stemming, Lemmatization, TF-IDF).
+- Redução de dimensionalidade com PCA.
 
----
+### 2. 🕷️ Web Scraper & Automação de Dados (Em breve)
+**Tecnologias:** Python, SQL, Selenium/BeautifulSoup.
+- Coleta automatizada de dados reais para análise de mercado.
+- Estruturação de bancos de dados relacionais para armazenamento de longo prazo.
 
-## ⚙️ Técnicas Aplicadas
-
-### 📌 Pré-processamento de Dados
-- Discretização (bins fixos e variáveis)
-- Normalização com:
-  - MinMaxScaler
-  - StandardScaler
-  - Norma L2
-
-### 📌 Transformações Estatísticas
-- Power Transformation
-- Funções personalizadas com FunctionTransformer
-
-### 📌 Processamento de Linguagem Natural (NLP)
-- Remoção de stopwords
-- Stemming
-- Lemmatization
-- Bag-of-Words
-- Bag-of-n-Grams (bigrams)
-- TF-IDF
-
-### 📌 Modelagem
-- Regressão Logística para classificação de sentimentos
-
-### 📌 Vetorização de Dados Categóricos
-- One-hot encoding
-- Dummy coding
-- Effect coding
-
-### 📌 Redução de Dimensionalidade
-- PCA (Principal Component Analysis)
+### 3. 📈 Dashboard de Inteligência de Negócio (Em breve)
+**Tecnologias:** SQL, Looker Studio / Power BI.
+- Transformação de dados brutos em visualizações estratégicas.
+- Foco em KPIs de priorização e gestão de projetos.
 
 ---
 
-## 📊 Resultados
+## 🧠 Habilidades Técnicas
 
-- Melhoria na qualidade dos dados após normalização e transformação
-- Redução de dimensionalidade mantendo a maior parte da variância dos dados
-- Vetorização eficiente de dados textuais para modelos de classificação
-- Comparação entre diferentes técnicas de encoding categórico
-
----
-
-## 🚀 Tecnologias Utilizadas
-
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- NLTK / spaCy
-- Matplotlib / Seaborn
+- **Linguagens:** Python, Java (Maven/IntelliJ), SQL.
+- **Data Science:** Feature Engineering, Machine Learning, Análise Estatística.
+- **Engenharia de Software:** CI/CD (GitHub Actions), CRUD Systems, Automação de Testes.
+- **Ferramentas:** Git, Docker, Jupyter Notebooks.
 
 ---
 
-## 📌 Conclusão
+## 📬 Contato
 
-Este projeto demonstra um pipeline completo de preparação de dados e aplicação de técnicas fundamentais em Machine Learning, destacando a importância do tratamento adequado das features e da escolha correta de representações dos dados.
+- **LinkedIn:** [Seu Link do LinkedIn Aqui]
+- **Email:** [Seu Email Aqui]
 
 ---
-
-## 📁 Estrutura do Projeto
+"Transformando dados em decisões e código em soluções de alta performance."
