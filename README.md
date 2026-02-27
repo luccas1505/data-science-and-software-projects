@@ -1,20 +1,3 @@
-Como você já subiu a pasta do projeto de Pipeline, o seu repositório agora precisa de um README principal (o "README da raiz"). Ele vai servir como o mapa do seu portfólio, explicando quem você é e o que são cada uma das pastas lá dentro.
-
-Aqui está um modelo profissional e direto, focado no seu Top 3 (Engenharia de Software + Dados).
-
-📝 O que fazer agora:
-Abra o Bloco de Notas.
-
-Cole o texto abaixo.
-
-Salve como README.md.
-
-Mova esse arquivo para a raiz do seu repositório (fora da pasta do pipeline).
-
-No terminal, use: git add README.md, git commit -m "docs: adiciona readme principal", git push.
-
-Conteúdo do README Principal:
-Markdown
 # 🚀 Engenharia de Software & Ciência de Dados | Portfólio
 
 Seja bem-vindo ao meu repositório de projetos! Aqui reúno soluções técnicas que desenvolvi durante minha graduação em **Engenharia de Software (Infnet)** e especializações em **Ciência de Dados (Alura)**. 
@@ -55,8 +38,8 @@ Meu foco é a intersecção entre o desenvolvimento de software robusto e a extr
 
 ## 📬 Contato
 
-- **LinkedIn:** [Seu Link do LinkedIn Aqui]
-- **Email:** [Seu Email Aqui]
+- **LinkedIn:** https://www.linkedin.com/in/luccas-oliveira-lima-b8b2991ab/
+- **Email:** luccasoliveira.rj@gmail.com
 
 ---
 "Transformando dados em decisões e código em soluções de alta performance."
